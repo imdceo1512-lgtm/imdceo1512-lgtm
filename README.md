@@ -20,7 +20,7 @@ A scheduling dashboard for multi-city DBA teams. It supports role-aware shift ru
 
 **Stack:** React, TypeScript, Tailwind CSS, Cloudflare Workers, D1
 
-### AFKKS Ponduru Khadi Platform (private repository)
+### [AFKKS Ponduru Khadi Platform](https://afkks.in)
 
 A bilingual English and Telugu storefront and operations platform for Ponduru Khadi. The project combines a product catalog and ordering with role-based staff workflows and a heritage archive.
 
