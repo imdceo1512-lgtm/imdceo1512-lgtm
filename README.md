@@ -51,7 +51,8 @@ I use Codex and Antigravity to help turn requirements into implementation plans,
 
 - **Rota Generator** — used AI to investigate mobile layout and accessibility issues, review authentication and data flows, and run browser, build, and TypeScript checks.
 - **AFKKS** — used AI to review checkout and Spring Security flows, investigate startup behavior, compare deployment options, and add security and startup tests and run backend and frontend checks.
-- **Db2 and Java notes** — used AI to structure lessons, draft examples and diagrams, and produce Markdown and HTML study material. Structural and link checks support the course review. Db2 lab execution requires a suitable lab environment and was outside the static validation.
+- **Db2 notes** — used AI to structure lessons, draft examples and diagrams, and produce Markdown and HTML study material. Structural and link checks support the course review. Db2 lab execution requires a suitable lab environment and was outside the static validation.
+- **Java Full Stack (JFS) notes** — used Gemini to organize and develop Java study material and practice exercises.
 
 ## Professional background
 
