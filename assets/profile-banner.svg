@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">Uriti Sandeep</title>
+  <desc id="desc">IBM Db2 LUW Database Administrator and software project builder</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102238"/><stop offset="1" stop-color="#143b49"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8bc5c7" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1000" height="240" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="240" rx="16" fill="url(#grid)"/>
+  <path d="M42 55h45" stroke="#4dd8c4" stroke-width="4" stroke-linecap="round"/>
+  <text x="42" y="111" fill="#f3f8fa" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Uriti Sandeep</text>
+  <text x="43" y="151" fill="#aee7df" font-family="Segoe UI, Arial, sans-serif" font-size="23">IBM Db2 LUW DBA</text>
+  <text x="43" y="183" fill="#b9cdd5" font-family="Segoe UI, Arial, sans-serif" font-size="17">Database operations · Automation · Web applications</text>
+  <g fill="none" stroke="#55d5c4" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M738 91l-51 27 51 27m133-54 57 27-57 27M804 45v22m0 108v22" opacity=".65"/>
+    <path d="M750 83v74c0 13 24 23 54 23s54-10 54-23V83" fill="#183f4c"/>
+    <ellipse cx="804" cy="83" rx="54" ry="22" fill="#205160"/>
+    <path d="M750 108c0 13 24 23 54 23s54-10 54-23m-108 25c0 13 24 23 54 23s54-10 54-23"/>
+    <g fill="#55d5c4" stroke="none"><circle cx="687" cy="118" r="5"/><circle cx="922" cy="118" r="5"/><circle cx="804" cy="45" r="4"/><circle cx="804" cy="197" r="4"/></g>
+  </g>
+</svg>
