@@ -26,9 +26,9 @@ A bilingual English and Telugu storefront and operations platform for Ponduru Kh
 
 **Stack:** React, Vite, Java, Spring Boot, Spring Security, PostgreSQL, Supabase
 
-### Db2 LUW DBA Learning Course
+### [Technical Notes and Db2 DBA Course](https://github.com/imdceo1512-lgtm/notes)
 
-A structured learning project covering Db2 architecture, security, monitoring, performance, backup, and recovery. The curriculum includes operational scenarios and hands-on practice topics.
+A public collection of technical study notes. The IBM Db2 LUW 12.1 course spans 68 lessons covering architecture, security, monitoring, performance, backup, and recovery, with lab exercises and troubleshooting references. The repository also includes Java full-stack notes and a browser-based Java practice lab.
 
 ## Professional background
 
