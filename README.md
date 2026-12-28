@@ -45,6 +45,14 @@ A public collection of technical study notes with a 68-lesson IBM Db2 LUW 12.1 c
 - Includes lab exercises, troubleshooting references, command examples, and diagrams for practical study.
 - Includes Java notes in HTML and a browser-based Java practice lab.
 
+## AI-assisted development
+
+I use Codex to help turn requirements into implementation plans, inspect code, investigate defects, and build regression checks. I set the scope, review the findings, and decide which changes to publish.
+
+- **Rota Generator** — used AI to investigate mobile layout and accessibility issues, review authentication and data flows, and run browser, build, and TypeScript checks.
+- **AFKKS** — used AI to review checkout and Spring Security flows, investigate startup behavior, compare deployment options, and add security and startup tests and run backend and frontend checks.
+- **Db2 and Java notes** — used AI to structure lessons, draft examples and diagrams, and produce Markdown and HTML study material. Structural and link checks support the course review. Db2 lab execution requires a suitable lab environment and was outside the static validation.
+
 ## Professional background
 
 - **Database Administrator**, Tata Consultancy Services
