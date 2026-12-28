@@ -2,33 +2,48 @@
 
 ![Uriti Sandeep — IBM Db2 LUW DBA and full-stack project work](assets/profile-banner.svg)
 
-I'm an IBM Db2 LUW Database Administrator with production support experience since 2021. I work on database availability, backup and recovery, performance troubleshooting, and incident management. I also build web applications that put my interest in automation and reliable systems into practice.
+I'm an IBM Db2 LUW Database Administrator with production support experience since 2021. My work focuses on database availability, backup and recovery, performance troubleshooting, and incident management. I also build web applications that support operational workflows and automate repetitive tasks.
 
 ## Database administration
 
-- **Db2 LUW** — installation, upgrades, migration, configuration, HADR, and security
-- **Recovery** — online and offline backups, restore, and rollforward
-- **Troubleshooting** — diagnostic logs, snapshots, `db2top`, and `db2pd`
-- **Operations** — tablespace management, production support, SLA tracking, and incident handling
+- **Db2 LUW** — installation, upgrades, migration, instance and database configuration, HADR, and security
+- **Backup and recovery** — online and offline backups, restore, redirected restore, and rollforward
+- **Diagnostics** — db2diag logs, snapshots, `db2top`, and `db2pd` for investigating production issues
+- **Operations** — tablespace management, monitoring, SLA tracking, incident handling, and escalation
 - **Platforms and tools** — Linux, Unix, Windows, Oracle, ServiceNow, Jira, and PuTTY
 
 ## Featured projects
 
 ### [DBA Shift Rota Generator](https://github.com/imdceo1512-lgtm/Rota-Gen)
 
-A scheduling dashboard for multi-city DBA teams. It supports role-aware shift rules, leave and compensatory time, published schedules, access controls, and audit history.
+A scheduling dashboard for multi-city DBA teams, designed around shift coverage and operational rules.
 
-**Stack:** React, TypeScript, Tailwind CSS, Cloudflare Workers, D1
+- Generates monthly rotas using role requirements, weekend spacing, holidays, leave, and compensatory time.
+- Supports draft and published schedules, editor approvals, read-only team views, and an audit history of changes.
+- Syncs shared schedules through Cloudflare Workers and D1, with browser caching and Excel, CSV, and JSON exports.
+- Includes TypeScript checks and regression tests for scheduling, storage, the Worker API, and browser behavior.
+
+**Technology** · React · TypeScript · Tailwind CSS · Cloudflare Workers · D1
 
 ### [AFKKS Ponduru Khadi Platform](https://afkks.in)
 
-A bilingual English and Telugu storefront and operations platform for Ponduru Khadi. The project combines a product catalog and ordering with role-based staff workflows and a heritage archive.
+A bilingual English and Telugu storefront and operations platform for Ponduru Khadi. The site brings together product ordering, staff workflows, and a heritage archive.
 
-**Stack:** React, Vite, Java, Spring Boot, Spring Security, PostgreSQL, Supabase
+- Presents the weaving process and cultural material alongside a responsive product catalog.
+- Supports fractional yardage, stock-aware checkout, rebates, tax calculations, order tracking, and PDF invoices.
+- Uses role-based access and staff OTP verification for operations, with PostgreSQL-backed order and inventory data.
+- Connects a React frontend to a Java and Spring Boot REST API, with automated tests for key security and order workflows.
+
+**Technology** · React · Vite · Java · Spring Boot · Spring Security · PostgreSQL · Supabase
 
 ### [Technical Notes and Db2 DBA Course](https://github.com/imdceo1512-lgtm/notes)
 
-A public collection of technical study notes. The IBM Db2 LUW 12.1 course spans 68 lessons covering architecture, security, monitoring, performance, backup, and recovery, with lab exercises and troubleshooting references. The repository also includes Java full-stack notes and a browser-based Java practice lab.
+A public collection of technical study notes with a 68-lesson IBM Db2 LUW 12.1 course and Java full-stack material.
+
+- Organizes Db2 topics from host readiness and database architecture through security, monitoring, performance, and recovery.
+- Covers HADR, replication, upgrades, migration, and operational automation, with incident and recovery capstone exercises.
+- Includes lab exercises, troubleshooting references, command examples, and diagrams for practical study.
+- Includes Java notes in HTML and a browser-based Java practice lab.
 
 ## Professional background
 
